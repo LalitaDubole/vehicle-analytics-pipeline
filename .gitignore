@@ -1,0 +1,7 @@
+*.mp4
+*.exe
+mediamtx/auto
+mediamtx/auto.*
+traffic/
+.env
+node_modules/
