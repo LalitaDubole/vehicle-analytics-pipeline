@@ -8,3 +8,4 @@ node_modules/
 *.engine
 __pycache__/
 *.pyc
+venv/
