@@ -5,3 +5,4 @@ mediamtx/auto.*
 traffic/
 .env
 node_modules/
+*.engine
